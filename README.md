@@ -57,6 +57,7 @@ HAMS-web-distributed-systems/
 ├── .gitignore              # Version control exclusion rules
 ├── .oxlintrc.json          # Linter configuration rules
 └── README.md               # Formal project documentation and deployment guide
+```
 
 ---
 
@@ -97,3 +98,20 @@ Follow the procedure below to deploy the database and execute the web applicatio
 3. Install all required Node.js dependencies:
    ```bash
    npm install
+   ```
+   > **Note for Windows PowerShell Users:** If script execution policies restrict `npm`, execute `npm.cmd install` instead.
+4. Start the local Vite development server:
+   ```bash
+   npm run dev
+   ```
+   > **Note for Windows PowerShell Users:** If script execution policies restrict `npm`, execute `npm.cmd run dev` instead.
+5. Open the local server URL displayed in the terminal (default: `http://localhost:5173/`) in any modern web browser.
+
+---
+
+## 6. Verification & Quality Assurance
+
+Prior to submission, this repository was independently validated from a clean archive download (`Download ZIP`) into an isolated directory:
+* **Dependency Integrity:** `npm install` resolved and installed all required packages cleanly from `package.json` and `package-lock.json`.
+* **Runtime Execution:** `npm run dev` compiled and served the React application without missing asset paths (`src/` or `public/`) or runtime console errors.
+* **Database Portability:** `school_homework_db.sql` imported cleanly into MySQL via phpMyAdmin without syntax or constraint errors.
