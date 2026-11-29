@@ -57,3 +57,43 @@ HAMS-web-distributed-systems/
 ├── .gitignore              # Version control exclusion rules
 ├── .oxlintrc.json          # Linter configuration rules
 └── README.md               # Formal project documentation and deployment guide
+
+---
+
+## 4. Functional Modules
+
+1. **Role-Based Dashboard & Navigation**
+   Provides distinct operational views for teachers, students, and parents/guardians, ensuring each user accesses relevant academic tools and records.
+2. **Academic Level Management (Primary & Secondary)**
+   Organizes subjects, classes, and coursework workflows according to primary and secondary educational levels.
+3. **Homework Creation & Publishing**
+   Allows instructors to define assignment titles, subject areas, descriptions, target classes, and due dates.
+4. **Submission & Grading Workflow**
+   Enables students to submit completed assignments and review scores/remarks, while allowing teachers to evaluate submissions and record grades.
+5. **Announcements & Academic Notices**
+   Facilitates timely distribution of class reminders, test schedules, and general school updates.
+6. **Relational Database Schema (`school_homework_db.sql`)**
+   Defines structured tables, primary/foreign key constraints, and seed records to ensure referential integrity across all system entities.
+
+---
+
+## 5. Installation & Local Deployment Guide
+
+Follow the procedure below to deploy the database and execute the web application locally.
+
+### 5.1 System Prerequisites
+* **Node.js** (v18.0 or later) and **npm** installed on the host machine.
+* **XAMPP** (or an equivalent local MySQL/MariaDB and phpMyAdmin environment).
+
+### 5.2 Database Configuration
+1. Launch the **XAMPP Control Panel** and start both the **Apache** and **MySQL** services.
+2. Navigate to **phpMyAdmin** via a web browser at `http://localhost/phpmyadmin/`.
+3. Create a new database named **`school_homework_db`**.
+4. Select **`school_homework_db`** from the left navigation panel, open the **Import** tab, select `school_homework_db.sql` from the root directory of this repository, and execute the import.
+
+### 5.3 Frontend Installation & Execution
+1. Download or clone this repository and extract the archive to a local directory.
+2. Open a terminal (Command Prompt, PowerShell, or Bash) inside the root project folder containing `package.json`.
+3. Install all required Node.js dependencies:
+   ```bash
+   npm install
